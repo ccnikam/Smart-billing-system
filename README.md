@@ -17,7 +17,7 @@ git clone https://github.com/ccnikam/Smart-billing-system.git
 cd Smart-billing-system
 ```
 
-Open `Index.html` in a browser. No install needed.
+Open `Index.html` in any modern browser. No installation or build step required.
 
 ## Author
 
